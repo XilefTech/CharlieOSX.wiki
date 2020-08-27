@@ -18,3 +18,16 @@ Last but not least CharlieOSX is under constant development so if you got a prob
 4. Everything should be now completely set up and ready to use. Just put your code in main.py
 
 You can find more details about the Installation process [here](https://github.com/XilefTech/CharlieOSX/wiki/Installation)
+
+## Working with CharlieOSX
+
+There are two main possibilities to use CharlieOSX:
+
+### 1. Using CharlieOSX as-is with its on-board user interface
+In this mode, you're not writing any Code yourself and you will use the full potential of CharlieOSX just from the Brick-display!
+You will be able to program your robot to drive and do certain actions just by entering numbers on the brick, which you will be able to change on the fly, so there is no downtime, what soever for downloading or compiling code again to test your changes.
+
+### 2. Only using the Driving Methods in your own code:
+If you're using CharlieOS only for it's self-correcting and gyro-driven driving methods you won't get the UI on the display, but you will be able to write your own code in addition to the driving stuff.
+
+More information on how to work with CharlieOSX can be found on the corresponding wiki page [here]()
