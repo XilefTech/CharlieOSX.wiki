@@ -23,7 +23,7 @@ You can find more details about the Installation process [here](https://github.c
 
 There are two main possibilities to use CharlieOSX:
 
-### 1. Using CharlieOSX as-is with its on-board user interface
+### 1. Using CharlieOSX with its on-board user interface
 In this mode, you're not writing any Code yourself and you will use the full potential of CharlieOSX just from the Brick-display!
 You will be able to program your robot to drive and do certain actions just by entering numbers on the brick, which you will be able to change on the fly, so there is no downtime, what soever for downloading or compiling code again to test your changes.
 
