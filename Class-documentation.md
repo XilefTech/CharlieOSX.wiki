@@ -8,6 +8,14 @@ Params:
 |settingsPath   |path to the settings File on the brick                       |String   	|`'settings.json'`|
 |logFilePath   	|path to the folder for the logs, when empty, default to logs |String   	|`''`   	  |
 
+Methods:
+|Method	        |Description
+|---	        |---	    
+|storeSettings 	|Writes the given data as a json stream to the file at given location
+|loadSettings 	|returns a dict of the settings from the given path
+|applySettings 	|applies the current settings to take effect
+
+
 
 ## Class Logger
 'Logger' is our custom-made Logger to log data both in the console and to a .log file for analysation of errors.
@@ -18,6 +26,18 @@ Params:
 |config   	|the parsed config	                                      |Dictionary   	|
 |settings       |the parsed settings                                          |Dictionary   	|
 |fileLocation  	|path to the folder for the logs, when empty, default to logs |String   	|
+
+Methods:
+|Method	                |Description
+|---	                |---	    
+|getFormattedTime 	|Writes the given data as a json stream to the file at given location
+|debug          	|Prints a message to both the log and the console with a [debug] tag
+|info           	|see debug, but with [info] tag
+|warn           	|see debug, but with [warn] tag and creates a popup on-sreen
+|error           	|same as warn, but with [error] tag
+|getScreenRefreshNeeded	|returns wether or not the screen needs to be refreshed to override old text
+|setScreenRefreshNeeded	|used to set the Variable for screen refreshing
+
 
 
 ## Class Robot
