@@ -17,4 +17,4 @@ Last but not least CharlieOSX is under constant development so if you got a prob
 3. Go through the entire config.cfg and put in the parameters of your robot
 4. Everything should be now completely set up and ready to use. Just put your code in main.py
 
-You can find more details about the Installation process [here](https://github.com/XilefTech/CharlieOSX/wiki/Home)
+You can find more details about the Installation process [here](https://github.com/XilefTech/CharlieOSX/wiki/Installation)
