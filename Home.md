@@ -1,6 +1,6 @@
 # Welcome to the CharlieOSX wiki!
 
-## Introduction:
+## Introduction
 
 ### What is CharlieOSX?
 I would describe CharlieOSX as a kind of developing platform, based on Micropython and [Pybricks](pybricks.com). It is meant to be used on LEGO Mindstorms Ev3 Robots (support for more hubs might be comming in the future) to accurately control your robot, nomatter how it's built.
@@ -12,3 +12,8 @@ CharlieOSX offers a user-friendly UI on the Brick-Display even with some little 
 Last but not least CharlieOSX is under constant development so if you got a problem, it will be fixed very soon!
 
 ## Installation
+1. Download the project from this repo. Soon you'll be able to find the latest (somewhat) stable release [here](https://github.com/XilefTech/CharlieOSX/releases)
+2. Open the Project in VSCode
+3. Go through the entire config.cfg and put in the parameters of your robot
+4. Everything should be now completely set up and ready to use. Just put your code in main.py
+You can find more details about the Installation process [here](https://github.com/XilefTech/CharlieOSX/wiki/Home)
