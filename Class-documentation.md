@@ -30,7 +30,7 @@ Params:
 Methods:
 |Method	                |Description
 |---	                |---	    
-|getFormattedTime 	|Writes the given data as a json stream to the file at given location
+|getFormattedTime 	|Returns the current time, formatted as [DD.MM.YYYY-hh:mm:ss]
 |debug          	|Prints a message to both the log and the console with a [debug] tag
 |info           	|see debug, but with [info] tag
 |warn           	|see debug, but with [warn] tag and creates a popup on-sreen
