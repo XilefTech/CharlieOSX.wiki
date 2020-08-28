@@ -51,6 +51,21 @@ Params:
 |brick          |initialized EV3-Brick                                        |EV3-Brick Class	|
 |logger  	|initialized logger                                           |Logger Class   	|
 
+Methods:
+|Method	        |Description
+|---	        |---	    
+|execute 	|Interprets the number codes and calls the functions below accordingly
+|breakMotors   	|stops all driving-motors
+|turn         	|turns the robot
+|straight      	|drives a straight line whilst self-correcting with gyro-data
+|intervall     	|drives back and forth in a straight line
+|curve  	|drives a curve calculated by robot-move-distance and total curve angle
+|toColor	|drives straight until a (or multiple) color sensor(s) see a given color
+|toWall  	|drives straight until a button-sensor is pressed
+|action 	|drives the action motors or a gearing port
+
+
+
 ## Class UI
 'UI' is the class that contains all the user interface stuff for the GUI on the brick display.
 
@@ -62,3 +77,15 @@ Params:
 |brick          |initialized EV3-Brick                                        |EV3-Brick Class	|
 |logger  	|initialized logger                                           |Logger Class   	|
 |settingsPath   |path to the settings File on the brick                       |String   	|
+
+Methods:
+|Method	                |Description
+|---	                |---	    
+|mainloop       	|method that puts all pieces of the UI together
+|drawMenu       	|draws a Menu
+|drawScrollBar         	|sub-method for drawing a scroll-bar on the side
+|drawSettings      	|sub-method for drawing the settings sub-menu
+|animate        	|sub-method to draw the transitioning animation
+|drawDictlist   	|lists a Dictionary on the screen
+|drawList       	|draws a List on the screen
+|drawExtendableList  	|draws a List on the screen with a little + symbol at the end to extend it
