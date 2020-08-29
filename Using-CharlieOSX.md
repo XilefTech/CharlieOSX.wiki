@@ -15,7 +15,7 @@ or you use the driving methods directly, for example:
 ```python
 os.robot.straight(100, 20) # drives forwards in a straight line with 100% motor speed for 20cm
 ```
-You can find a detailed list of all the driving methods [here](https://github.com/XilefTech/CharlieOSX/wiki/Class-Documentation#Robot)
+You can find a detailed list of all the driving methods [here](https://github.com/XilefTech/CharlieOSX/wiki/Class-Documentation#class-robot)
 
 
 ### Please Note: Many of the driving methods are using a gyro-sensor to drive accurately and currently driving without gyro is not supported and won't work!
