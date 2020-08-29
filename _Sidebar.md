@@ -1,4 +1,4 @@
-### The CharlieOSX Wiki
+### The CharlieOSX Wiki:
 * [Home](https://github.com/XilefTech/CharlieOSX/wiki)
 * [Installation](https://github.com/XilefTech/CharlieOSX/wiki/Installation)
 * [Usage](https://github.com/XilefTech/CharlieOSX/wiki/Using-CharlieOSX)
