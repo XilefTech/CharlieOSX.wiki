@@ -3,6 +3,7 @@
 * The Lego Mindstorms EV3 MicroPython Extension installed
 * An SD-Card with the EV3-Micropython image in your EV3-Brick and booted up
 
+### Now to install CharlieOSX follow these steps:
 
 1. Download the project from this repo. Soon you'll be able to find the latest (somewhat) stable release here
 2. Open the Project in VSCode
