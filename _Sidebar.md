@@ -7,3 +7,4 @@
   * [Logger](https://github.com/XilefTech/CharlieOSX/wiki/Class-documentation#class-logger)
   * [Robot](https://github.com/XilefTech/CharlieOSX/wiki/Class-documentation#class-robot)
   * [UI](https://github.com/XilefTech/CharlieOSX/wiki/Class-documentation#class-ui)
+* [Roadmap](https://github.com/XilefTech/CharlieOSX/wiki/Roadmap)
